@@ -11,9 +11,9 @@
 
 // ─── Database Credentials ───
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'tipmrnhl_timeshopsave');
-define('DB_USER', 'tipmrnhl_timesave');
-define('DB_PASS', 'SecurePass123!');
+define('DB_NAME', 'tipmrnhl_timesave');
+define('DB_USER', 'tipmrnhl_ts');
+define('DB_PASS', 'TsSecurePass123!');
 define('DB_CHARSET', 'utf8mb4');
 define('DB_PORT', 3306);
 
